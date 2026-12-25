@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://yyexee.github.io/android-unseen-remote/"><img src="docs/assets/banner.svg" alt="Android 无感远控" width="100%"></a>
+  <a href="https://yyexee.github.io/android-unseen-remote/"><img src="https://github.com/yyexee/android-unseen-remote/raw/main/docs/assets/banner.svg" alt="Android 无感远控" width="100%"></a>
 </p>
 
 <p align="center"><a href="https://yyexee.github.io/android-unseen-remote/"><b>⬆ 必看教程文档 · Essential Tutorial Docs</b></a></p>
