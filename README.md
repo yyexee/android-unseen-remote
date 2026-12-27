@@ -45,7 +45,8 @@
 
 ## 它是什么
 
-**Android 无感远控**（无障碍覆盖层点击穿透 / GHOSTTAP 类）的**防御向研究**与检测工具：记录 AOSP 机制、可观测特征与修复建议。**本仓库不包含任何可直接运行的攻击载荷**（无远控、无数据采集、无自动授权、无反卸载/免杀逻辑）。
+
+Defensive mobile security research into covert touch-hijacking techniques anchors android-unseen-remote, an investigative suite dissecting GHOSTTAP overlay click-through mechanics on Android platforms. Security analysts gain controlled proof-of-concept harnesses for studying AccessibilityService abuse, runtime telemetry rules that surface transparent window-layer interception, and concrete view-filtering countermeasures to harden sensitive mobile applications against silent remote manipulation.
 
 ## 内容
 
